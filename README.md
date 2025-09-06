@@ -1,5 +1,5 @@
 # RFM Customer Segmentation Analysis
-![Dashboard](/Images/RFM1.png)
+![Dashboard](/Images/customer_segmentation.png)
 
 
 ## Project Overview
